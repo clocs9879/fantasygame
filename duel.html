@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Draft Duel — Fantasy 1v1</title>
+  <meta name="description" content="Draft a five-a-side fantasy team against a rival manager from the same player pool, pick your tactics and settle it in one match.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Fantasy 1v1 home">
+      <span class="brand-mark" aria-hidden="true">XI</span>
+      <span>Fantasy 1v1<small>Game 02 · Draft Duel</small></span>
+    </a>
+    <nav class="header-nav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Hub</a>
+      <a class="nav-link" href="cup.html">Cup Run</a>
+      <a class="nav-link is-active" href="duel.html" aria-current="page">Draft Duel</a>
+    </nav>
+  </header>
+
+  <main class="game-main">
+    <section class="view is-active" id="draftView" aria-label="Draft Duel draft">
+      <div class="duel-head" id="duelDugout"></div>
+      <div class="duel-banner" id="duelBanner"></div>
+      <div class="duel-draft-grid">
+        <div class="duel-side" id="userSide"></div>
+        <div class="duel-side is-ai" id="aiSide"></div>
+        <aside class="board duel-scout" id="duelScout" aria-live="polite"></aside>
+      </div>
+    </section>
+
+    <section class="view" id="matchView" aria-label="Tactics and kick-off">
+      <div id="matchContent"></div>
+    </section>
+
+    <section class="view" id="resultView" aria-label="Duel result">
+      <div id="resultContent"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Fantasy 1v1 · Draft Duel. Progress is saved in this browser.</p>
+    <p><a href="index.html">Game hub</a> · <a href="cup.html">Try Cup Run</a></p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="engine.js"></script>
+  <script src="duel.js"></script>
+</body>
+</html>

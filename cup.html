@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cup Run — Fantasy 1v1</title>
+  <meta name="description" content="Draft a 4-3-3 fantasy squad under budget and play a full cup tournament with group tables, semi-finals and a final.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Fantasy 1v1 home">
+      <span class="brand-mark" aria-hidden="true">XI</span>
+      <span>Fantasy 1v1<small>Game 01 · Cup Run</small></span>
+    </a>
+    <nav class="header-nav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Hub</a>
+      <a class="nav-link is-active" href="cup.html" aria-current="page">Cup Run</a>
+      <a class="nav-link" href="duel.html">Draft Duel</a>
+    </nav>
+  </header>
+
+  <main class="game-main">
+    <section class="view is-active" id="draftView" aria-label="Squad draft">
+      <div class="dugout" id="draftDugout"></div>
+      <div class="draft-layout">
+        <div class="pitch-card">
+          <div class="pitch-top">
+            <strong id="pitchTitle">Your XI · 4-3-3</strong>
+            <span>Tap an empty slot to scout · tap a player to undo</span>
+          </div>
+          <div class="pitch" id="pitch" role="group" aria-label="4-3-3 formation"></div>
+        </div>
+        <aside class="board" id="scoutBoard" aria-live="polite"></aside>
+      </div>
+    </section>
+
+    <section class="view" id="cupView" aria-label="Cup tournament">
+      <div id="cupContent"></div>
+    </section>
+
+    <section class="view" id="summaryView" aria-label="Cup summary">
+      <div id="summaryContent"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Fantasy 1v1 · Cup Run. Progress is saved in this browser.</p>
+    <p><a href="index.html">Game hub</a> · <a href="duel.html">Try Draft Duel</a></p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="engine.js"></script>
+  <script src="cup.js"></script>
+</body>
+</html>

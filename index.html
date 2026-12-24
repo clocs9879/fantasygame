@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fantasy 1v1 — Two ways to play</title>
+  <meta name="description" content="Draft a fantasy football squad under budget and play two game modes: Cup Run and Draft Duel.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-dark">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Fantasy 1v1 home">
+      <span class="brand-mark" aria-hidden="true">XI</span>
+      <span>Fantasy 1v1<small>Draft. Simulate. Argue.</small></span>
+    </a>
+    <nav class="header-nav" aria-label="Main navigation">
+      <a class="nav-link is-active" href="index.html" aria-current="page">Home</a>
+      <a class="nav-link" href="cup.html">Cup Run</a>
+      <a class="nav-link" href="duel.html">Draft Duel</a>
+    </nav>
+  </header>
+
+  <main class="hub-main">
+    <section class="hub-hero">
+      <div>
+        <p class="eyebrow">Two ways to play. One player pool.</p>
+        <h1 class="hub-title">Fantasy <span>1 v 1</span></h1>
+        <p class="hub-lede">Spend a budget on football legends, fill your formation and simulate the matches. Build a full eleven for a cup run, or go five-a-side and beat a rival manager in a single night.</p>
+        <div class="hub-actions">
+          <a class="btn btn-lime" href="cup.html">Start Cup Run</a>
+          <a class="btn btn-light-outline" href="duel.html">Play Draft Duel</a>
+        </div>
+        <ul class="hub-tags" aria-label="Game features">
+          <li>Safe draft, no dead ends</li>
+          <li>Undo every pick</li>
+          <li>Progress saves automatically</li>
+        </ul>
+      </div>
+
+      <div class="pass-wrap" aria-hidden="true">
+        <div class="pass-shadow"></div>
+        <div class="match-pass">
+          <span class="pass-sticker">Admit two</span>
+          <div class="pass-top">
+            <span>Match pass</span>
+            <span class="pass-chip">$450M budget</span>
+          </div>
+          <span class="pass-label">Tonight's fixture</span>
+          <p class="pass-title">Your XI<br>vs the cup</p>
+          <div class="pass-pitch">
+            <div class="pass-dots"><span></span><span></span><span></span><span></span></div>
+          </div>
+          <div class="pass-bottom">
+            <div class="pass-stat">
+              <strong>4-3-3</strong>
+              <span>11 players · 8 slots</span>
+            </div>
+            <div class="pass-stat">
+              <strong>Group stage</strong>
+              <span>Semis · Final</span>
+            </div>
+            <div class="pass-barcode"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hub-section" id="modes" aria-labelledby="modes-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Choose your game</p>
+          <h2 id="modes-title">Two ways to play</h2>
+        </div>
+        <p>Both games share the same balanced player pool. Cup Run is a full career; Draft Duel is a fast five-a-side head-to-head.</p>
+      </div>
+
+      <div class="mode-grid">
+        <article class="mode-card mode-card-cup">
+          <div class="mode-top">
+            <span class="mode-number">01</span>
+            <span class="mode-badge">Full tournament</span>
+          </div>
+          <h3>Cup Run</h3>
+          <p>Draft an eleven in a 4-3-3, then play the group stage, semi-finals and final against seven rival clubs.</p>
+          <ul class="mode-list">
+            <li>11-a-side draft with a $450M budget</li>
+            <li>Offers checked so every pick leaves a route to a full squad</li>
+            <li>Group tables, live scores, top scorers and a match report</li>
+            <li>Progress saves in this browser</li>
+          </ul>
+          <div class="mode-footer">
+            <span class="mode-save" id="cupSave" hidden>Cup Run in progress</span>
+            <span class="mode-save" id="cupIdle">11 players · $450M</span>
+            <a class="btn btn-dark" href="cup.html">Open Cup Run</a>
+          </div>
+        </article>
+
+        <article class="mode-card mode-card-duel">
+          <div class="mode-top">
+            <span class="mode-number">02</span>
+            <span class="mode-badge">Quick match</span>
+          </div>
+          <h3>Draft Duel</h3>
+          <p>Go five-a-side under $160M. You and a rival manager pick from the same pool for the same positions, then meet in one match.</p>
+          <ul class="mode-list">
+            <li>1-1-2-1 formation: ST, LW, CM, CB, GK</li>
+            <li>Watch your opponent's picks in real time</li>
+            <li>Choose a striker and a team style before kick-off</li>
+            <li>Minute-by-minute score log and instant rematch</li>
+          </ul>
+          <div class="mode-footer">
+            <span class="mode-save" id="duelSave" hidden>Duel in progress</span>
+            <span class="mode-save" id="duelIdle">5 players · $160M</span>
+            <a class="btn btn-dark" href="duel.html">Open Draft Duel</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="hub-steps" aria-labelledby="how-title">
+      <div class="steps-inner">
+        <div>
+          <h2 id="how-title">How it plays</h2>
+          <p>No sign-up, no downloads. Everything runs in your browser and remembers where you left off.</p>
+        </div>
+        <ol class="step-list">
+          <li>
+            <b>01</b>
+            <div><strong>Spend your budget like a manager</strong><span>Tap a position, compare the players in the scout board and pick the one you want. Every price is in millions, so $450M means $450 million.</span></div>
+          </li>
+          <li>
+            <b>02</b>
+            <div><strong>Build a balanced side</strong><span>Team rating, attack and defence come from the players in each part of the pitch. A strong forward line cannot win on its own.</span></div>
+          </li>
+          <li>
+            <b>03</b>
+            <div><strong>Play the matches</strong><span>Results are simulated from team strength with a little randomness. Goals, scorers, penalties and tables are all worked out in code.</span></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Fantasy 1v1 · A browser mini-game built with plain HTML, CSS and JavaScript.</p>
+    <p>Everything is saved locally in this browser. <a href="cup.html">Cup Run</a> · <a href="duel.html">Draft Duel</a></p>
+  </footer>
+
+  <script src="engine.js"></script>
+  <script src="hub.js"></script>
+</body>
+</html>
